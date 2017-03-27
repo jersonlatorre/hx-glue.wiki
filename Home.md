@@ -1,1 +1,1 @@
-Welcome to GlueHX!
+Welcome to **GlueHX**!
